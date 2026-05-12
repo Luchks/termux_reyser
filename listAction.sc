@@ -4,7 +4,7 @@
 newsheet "Sheet1"
 movetosheet "Sheet1"
 offscr_sc_cols 0
-offscr_sc_rows 5
+offscr_sc_rows 0
 nb_frozen_rows 0
 nb_frozen_cols 0
 nb_frozen_screenrows 0
@@ -27,10 +27,16 @@ leftstring B2 = "father"
 leftstring D2 = "double"
 leftstring E2 = "x"
 leftstring J2 = "x"
+leftstring A3 = "010138"
 leftstring B3 = "father"
 leftstring E3 = "?"
+leftstring A4 = "010138"
 leftstring B4 = "me"
 leftstring C4 = "list calendar from terminal google"
+leftstring A5 = "010138"
 leftstring B5 = "me"
 leftstring C5 = "list calendar from terminal google"
-goto C5
+leftstring A6 = "010138"
+leftstring B6 = "esther"
+leftstring C6 = "se show row BORRADOR"
+goto A2
